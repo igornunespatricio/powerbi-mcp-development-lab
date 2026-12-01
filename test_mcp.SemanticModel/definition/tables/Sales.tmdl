@@ -2,6 +2,38 @@
 table Sales
 	lineageTag: c8f60113-5830-4a6d-8d4d-1fe2386c1390
 
+	/// Sum of sales revenue in the current filter context.
+	measure 'Total Sales' = SUM('Sales'[Sales Amount])
+		formatString: $#,##0.00
+		lineageTag: 3c835a54-bf51-4a66-bc25-5f05568ac9ce
+
+	/// Total sales for the equivalent date period one year earlier.
+	measure 'Sales Same Period Last Year' = CALCULATE([Total Sales], SAMEPERIODLASTYEAR('Calendar'[Date]))
+		formatString: $#,##0.00
+		lineageTag: e3e7f899-6702-41c2-95fd-8f63d783c9a8
+
+	/// Difference between current-period sales and sales in the same period last year; blank when no prior-year sales exist.
+	measure 'Sales YoY Change' =
+			VAR _salesLastYear = [Sales Same Period Last Year]
+			RETURN
+			    IF(
+			        ISBLANK(_salesLastYear),
+			        BLANK(),
+			        [Total Sales] - _salesLastYear
+			    )
+		formatString: $#,##0.00
+		lineageTag: 63736131-7481-4512-acfb-aaf812953253
+
+	/// Year-over-year sales change as a percentage of sales in the same period last year.
+	measure 'Sales YoY Change %' = DIVIDE([Sales YoY Change], [Sales Same Period Last Year])
+		formatString: 0.00%
+		lineageTag: 8538a307-4ec9-4368-957a-9f6c4e289a26
+
+	/// Total units sold in the current filter context.
+	measure 'Total Quantity Sold' = SUM('Sales'[Quantity])
+		formatString: #,##0
+		lineageTag: fc87169f-e86a-412c-8c41-7c4be78de709
+
 	column 'Sale ID'
 		lineageTag: f7ffff54-7308-44d3-8111-c465d698f0e5
 		isNameInferred
