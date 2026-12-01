@@ -1,0 +1,28 @@
+/// Region dimension with four sample sales territories.
+table Region
+	lineageTag: 68d3fb7b-5389-409c-a4b0-c321a2261aa1
+
+	column 'Region ID'
+		lineageTag: 4c448980-56e0-49ac-8ec1-6c65e502d9ee
+		isNameInferred
+		sourceColumn: [Region ID]
+
+	column Region
+		lineageTag: 0ca75d4c-c407-4d41-a228-2b8714eefc18
+		isNameInferred
+		sourceColumn: [Region]
+
+	partition Region = calculated
+		mode: import
+		source =
+				DATATABLE(
+				    "Region ID", INTEGER,
+				    "Region", STRING,
+				    {
+				        {1, "North"},
+				        {2, "South"},
+				        {3, "East"},
+				        {4, "West"}
+				    }
+				)
+

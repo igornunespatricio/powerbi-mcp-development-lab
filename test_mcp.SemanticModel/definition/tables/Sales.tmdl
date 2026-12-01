@@ -1,0 +1,64 @@
+/// Sample sales fact table with 16 transactions from January through April 2025.
+table Sales
+	lineageTag: c8f60113-5830-4a6d-8d4d-1fe2386c1390
+
+	column 'Sale ID'
+		lineageTag: f7ffff54-7308-44d3-8111-c465d698f0e5
+		isNameInferred
+		sourceColumn: [Sale ID]
+
+	column Date
+		lineageTag: 6eae7788-0602-4b30-a7b2-53f3b5792351
+		isNameInferred
+		sourceColumn: [Date]
+
+	column 'Region ID'
+		lineageTag: ddca95a2-4824-4466-9be8-8a1558b2f506
+		isNameInferred
+		sourceColumn: [Region ID]
+
+	column 'Sales Person ID'
+		lineageTag: 7dc3cd85-d0bb-4f61-86e7-beee817e8262
+		isNameInferred
+		sourceColumn: [Sales Person ID]
+
+	column Quantity
+		lineageTag: 313fc211-edf1-45b1-8d59-2fb3022e1953
+		isNameInferred
+		sourceColumn: [Quantity]
+
+	column 'Sales Amount'
+		lineageTag: 43ad6662-1f8d-43e8-bc36-66f31d97744d
+		isNameInferred
+		sourceColumn: [Sales Amount]
+
+	partition Sales = calculated
+		mode: import
+		source =
+				DATATABLE(
+				    "Sale ID", INTEGER,
+				    "Date", DATETIME,
+				    "Region ID", INTEGER,
+				    "Sales Person ID", INTEGER,
+				    "Quantity", INTEGER,
+				    "Sales Amount", CURRENCY,
+				    {
+				        {1, dt"2025-01-05T00:00:00", 1, 101, 3, 750.00},
+				        {2, dt"2025-01-12T00:00:00", 2, 102, 5, 1125.00},
+				        {3, dt"2025-01-20T00:00:00", 3, 103, 2, 460.00},
+				        {4, dt"2025-01-28T00:00:00", 4, 104, 4, 980.00},
+				        {5, dt"2025-02-03T00:00:00", 1, 102, 6, 1440.00},
+				        {6, dt"2025-02-11T00:00:00", 2, 103, 1, 275.00},
+				        {7, dt"2025-02-17T00:00:00", 3, 104, 7, 1575.00},
+				        {8, dt"2025-02-25T00:00:00", 4, 101, 2, 540.00},
+				        {9, dt"2025-03-04T00:00:00", 1, 103, 4, 920.00},
+				        {10, dt"2025-03-13T00:00:00", 2, 104, 3, 690.00},
+				        {11, dt"2025-03-19T00:00:00", 3, 101, 5, 1250.00},
+				        {12, dt"2025-03-27T00:00:00", 4, 102, 6, 1380.00},
+				        {13, dt"2025-04-02T00:00:00", 1, 104, 2, 520.00},
+				        {14, dt"2025-04-10T00:00:00", 2, 101, 8, 1840.00},
+				        {15, dt"2025-04-18T00:00:00", 3, 102, 3, 735.00},
+				        {16, dt"2025-04-26T00:00:00", 4, 103, 4, 1040.00}
+				    }
+				)
+

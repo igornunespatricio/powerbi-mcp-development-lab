@@ -9,7 +9,12 @@ model Model
 
 annotation __PBI_TimeIntelligenceEnabled = 1
 
-annotation PBI_ProTooling = ["DevMode"]
+annotation PBI_ProTooling = ["DevMode","MCP-PBIModeling"]
+
+ref table Calendar
+ref table Region
+ref table 'Sales Person'
+ref table Sales
 
 ref cultureInfo pt-BR
 

@@ -1,0 +1,12 @@
+relationship 'Sales to Calendar'
+	fromColumn: Sales.Date
+	toColumn: Calendar.Date
+
+relationship 'Sales to Region'
+	fromColumn: Sales.'Region ID'
+	toColumn: Region.'Region ID'
+
+relationship 'Sales to Sales Person'
+	fromColumn: Sales.'Sales Person ID'
+	toColumn: 'Sales Person'.'Sales Person ID'
+

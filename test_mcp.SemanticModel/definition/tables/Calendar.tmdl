@@ -1,0 +1,47 @@
+/// Calendar dimension covering 2025, with one row per day and standard date attributes.
+table Calendar
+	lineageTag: 784c8d9f-a212-4537-99fc-318c16e16b57
+	dataCategory: Time
+
+	column Date
+		lineageTag: 74d41791-28d1-4fce-99cb-ce8464df962b
+		isNameInferred
+		sourceColumn: [Date]
+
+	column Year
+		lineageTag: f7ee2fab-a7a6-41d7-9c98-25321322cd17
+		isNameInferred
+		sourceColumn: [Year]
+
+	column Quarter
+		lineageTag: a8ea9c82-dfff-4bb0-b797-2b97d3246878
+		isNameInferred
+		sourceColumn: [Quarter]
+
+	column 'Month Number'
+		lineageTag: 7cf99c32-300a-48ba-9a29-a9b0f2a0420e
+		isNameInferred
+		sourceColumn: [Month Number]
+
+	column Month
+		lineageTag: f41b8d8b-0bbe-434e-a0e9-8ddde08fe4b8
+		isNameInferred
+		sourceColumn: [Month]
+
+	column Day
+		lineageTag: 71d2e18a-e892-4157-88fc-586fe8b61ce1
+		isNameInferred
+		sourceColumn: [Day]
+
+	partition Calendar = calculated
+		mode: import
+		source =
+				ADDCOLUMNS(
+				    CALENDAR(DATE(2025, 1, 1), DATE(2025, 12, 31)),
+				    "Year", YEAR([Date]),
+				    "Quarter", "Q" & ROUNDUP(MONTH([Date]) / 3, 0),
+				    "Month Number", MONTH([Date]),
+				    "Month", FORMAT([Date], "MMMM"),
+				    "Day", DAY([Date])
+				)
+

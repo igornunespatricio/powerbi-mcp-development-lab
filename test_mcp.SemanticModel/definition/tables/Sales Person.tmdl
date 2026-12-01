@@ -1,0 +1,28 @@
+/// Sales person dimension with four sample representatives.
+table 'Sales Person'
+	lineageTag: b833265f-045a-46fc-bb04-7cfa8ca6e616
+
+	column 'Sales Person ID'
+		lineageTag: 9a83ac8a-9e64-4292-ba15-00a85483e21e
+		isNameInferred
+		sourceColumn: [Sales Person ID]
+
+	column 'Sales Person'
+		lineageTag: 0f0a7ca1-ba23-47c2-875a-b78f0e6edf3b
+		isNameInferred
+		sourceColumn: [Sales Person]
+
+	partition 'Sales Person' = calculated
+		mode: import
+		source =
+				DATATABLE(
+				    "Sales Person ID", INTEGER,
+				    "Sales Person", STRING,
+				    {
+				        {101, "Alex Morgan"},
+				        {102, "Jamie Chen"},
+				        {103, "Taylor Rivera"},
+				        {104, "Jordan Patel"}
+				    }
+				)
+
