@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "test_mcp"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ef2837a0-f650-40a4-8387-23478c98049e"
+  }
+}
