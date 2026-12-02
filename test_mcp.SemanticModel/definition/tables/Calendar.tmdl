@@ -1,4 +1,4 @@
-/// Calendar dimension covering 2025, with one row per day and standard date attributes.
+/// Calendar dimension covering 2024 and 2025, with one row per day and standard date attributes.
 table Calendar
 	lineageTag: 784c8d9f-a212-4537-99fc-318c16e16b57
 	dataCategory: Time
@@ -37,7 +37,7 @@ table Calendar
 		mode: import
 		source =
 				ADDCOLUMNS(
-				    CALENDAR(DATE(2025, 1, 1), DATE(2025, 12, 31)),
+				    CALENDAR(DATE(2024, 1, 1), DATE(2025, 12, 31)),
 				    "Year", YEAR([Date]),
 				    "Quarter", "Q" & ROUNDUP(MONTH([Date]) / 3, 0),
 				    "Month Number", MONTH([Date]),
