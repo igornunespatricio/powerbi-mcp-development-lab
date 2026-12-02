@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "9e40f203a7c96b7acd31",
   "position": {
-    "x": 32,
-    "y": 20,
-    "z": 0,
-    "height": 68,
-    "width": 1856,
-    "tabOrder": 0
+    "x": 216,
+    "y": 14,
+    "z": 50,
+    "height": 80,
+    "width": 860,
+    "tabOrder": 50
   },
   "visual": {
     "visualType": "textbox",
@@ -22,12 +22,12 @@
                     "value": "Sales Overview",
                     "textStyle": {
                       "fontFamily": "Segoe UI Semibold",
-                      "fontSize": "30px",
-                      "color": "#003FCC"
+                      "fontSize": "32px",
+                      "color": "#64E5DE"
                     }
                   }
                 ],
-                "horizontalTextAlignment": "center"
+                "horizontalTextAlignment": "left"
               }
             ]
           }

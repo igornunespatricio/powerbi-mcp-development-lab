@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "bc9982f2878ffd04e474",
   "position": {
-    "x": 972,
-    "y": 104,
-    "z": 4000,
-    "height": 410,
-    "width": 916,
-    "tabOrder": 4000
+    "x": 1050,
+    "y": 128,
+    "z": 2000,
+    "height": 420,
+    "width": 838,
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "pieChart",
@@ -61,7 +61,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#00A7E1'"
+                      "Value": "'#42D6D1'"
                     }
                   }
                 }
@@ -102,7 +102,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#3A0CA3'"
+                      "Value": "'#A3E9E5'"
                     }
                   }
                 }
@@ -143,7 +143,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#F72585'"
+                      "Value": "'#208F9B'"
                     }
                   }
                 }
@@ -184,7 +184,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#F77F00'"
+                      "Value": "'#1C6475'"
                     }
                   }
                 }
@@ -248,7 +248,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#183153'"
+                      "Value": "'#E4F3F4'"
                     }
                   }
                 }
@@ -272,7 +272,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#263D5A'"
+                      "Value": "'#A8C9CE'"
                     }
                   }
                 }
@@ -298,7 +298,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#FFFFFF'"
+                      "Value": "'#082633'"
                     }
                   }
                 }
@@ -329,7 +329,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#D9E6F2'"
+                      "Value": "'#15505D'"
                     }
                   }
                 }
@@ -338,7 +338,7 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "8D"
+                  "Value": "10D"
                 }
               }
             },
@@ -392,25 +392,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "foreground": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#003FCC'"
-                    }
-                  }
-                }
-              }
-            },
-            "showTooltipButton": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             }
@@ -443,14 +425,14 @@
             "alignment": {
               "expr": {
                 "Literal": {
-                  "Value": "'Center'"
+                  "Value": "'Left'"
                 }
               }
             },
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "18D"
+                  "Value": "17D"
                 }
               }
             },
@@ -459,7 +441,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#003FCC'"
+                      "Value": "'#64E5DE'"
                     }
                   }
                 }
@@ -476,6 +458,19 @@
               "expr": {
                 "Literal": {
                   "Value": "'Sales by Region'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }

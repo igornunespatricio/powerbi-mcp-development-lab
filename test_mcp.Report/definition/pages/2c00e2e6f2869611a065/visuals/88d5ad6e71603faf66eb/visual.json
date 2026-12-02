@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "88d5ad6e71603faf66eb",
   "position": {
-    "x": 32,
-    "y": 538,
-    "z": 2000,
-    "height": 510,
-    "width": 916,
-    "tabOrder": 2000
+    "x": 216,
+    "y": 568,
+    "z": 3000,
+    "height": 480,
+    "width": 816,
+    "tabOrder": 3000
   },
   "visual": {
     "visualType": "lineChart",
@@ -91,7 +91,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#0057FF'"
+                      "Value": "'#64E5DE'"
                     }
                   }
                 }
@@ -122,7 +122,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#183153'"
+                      "Value": "'#E4F3F4'"
                     }
                   }
                 }
@@ -146,7 +146,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#263D5A'"
+                      "Value": "'#A8C9CE'"
                     }
                   }
                 }
@@ -162,6 +162,17 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            },
+            "labelColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#A8C9CE'"
+                    }
+                  }
                 }
               }
             }
@@ -185,7 +196,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#FFFFFF'"
+                      "Value": "'#082633'"
                     }
                   }
                 }
@@ -216,7 +227,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#D9E6F2'"
+                      "Value": "'#15505D'"
                     }
                   }
                 }
@@ -225,7 +236,7 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "8D"
+                  "Value": "10D"
                 }
               }
             },
@@ -279,25 +290,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "foreground": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#003FCC'"
-                    }
-                  }
-                }
-              }
-            },
-            "showTooltipButton": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             }
@@ -330,14 +323,14 @@
             "alignment": {
               "expr": {
                 "Literal": {
-                  "Value": "'Center'"
+                  "Value": "'Left'"
                 }
               }
             },
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "18D"
+                  "Value": "17D"
                 }
               }
             },
@@ -346,7 +339,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#003FCC'"
+                      "Value": "'#64E5DE'"
                     }
                   }
                 }
@@ -363,6 +356,19 @@
               "expr": {
                 "Literal": {
                   "Value": "'Sales Trend by Year, Quarter and Month'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
